@@ -39,3 +39,8 @@ scripts/accounts.json
 
 # 판정기 배포 패키지 빌드 산출물
 /dist
+
+# 원인 분류 정비 작업용 로컬 데이터 (커밋 제외)
+scripts/*.csv
+만족도테스트.xlsx
+scripts/*.sql
