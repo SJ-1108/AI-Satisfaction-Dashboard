@@ -580,10 +580,12 @@ export default function FeedbackClient({
                 alignItems: "center",
                 justifyContent: "center",
                 gap: 100,
-                height: 300,
+                // 분류가 11종(+미분류)으로 늘어 범례가 300px 를 넘는다. 높이를 고정하면
+                // 범례가 카드 밖으로 튀어나오므로 최소 높이만 두고 범례만큼 카드가 늘어나게 한다.
+                minHeight: 300,
               }}
             >
-              <div style={{ position: "relative", width: 250, height: "100%", flexShrink: 0 }}>
+              <div style={{ position: "relative", width: 250, height: 300, flexShrink: 0 }}>
                 {mounted ? (
                   <Doughnut data={causeChartData} options={causeChartOptions} />
                 ) : (
@@ -610,7 +612,7 @@ export default function FeedbackClient({
                     padding: 0,
                     display: "flex",
                     flexDirection: "column",
-                    gap: 12,
+                    gap: 9,
                     flexShrink: 0,
                   }}
                 >
