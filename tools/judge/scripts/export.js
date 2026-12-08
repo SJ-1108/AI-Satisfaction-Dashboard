@@ -16,7 +16,7 @@ const outIdx = args.indexOf('--out');
 let mode = null, srcFile = srcArg;
 if (srcArg.endsWith('.json')) { const meta = JSON.parse(fs.readFileSync(srcArg, 'utf8')); mode = meta.mode; srcFile = meta.source; }
 
-const CAUSES = ['학습과 무관한 질의', '질의어 의도 판단 불가', '답변/서비스 범위 벗어남', '데이터 없음', '데이터 부족·보완', '질의 의도 불일치', 'AI 개발 이슈', '사실 오류', '기능 개선', '기타'];
+const CAUSES = ['참조 데이터 없음', '참조 데이터 보완 필요', 'AI 개발 이슈', '사실 오류', '질의 의도 불일치', '답변 내용 미흡', '신규 기능·서비스 개선', '서비스 제공 범위 외', '정상 답변', '판단 불가', '기타']; // 2026-12 개편 11종 (lib/cause-categories.ts 와 동일)
 const STATUS = ['처리 불가', '검토중', '보류', '처리완료', '미확인'];
 const TIERS = ['1단', '2단'];
 const deptDoc = fs.readFileSync(path.join(root, 'docs/유관부서_배정기준_v1.0_261109.md'), 'utf8');

@@ -79,7 +79,7 @@
 <h2>4. 대시보드에서 보이는 것</h2>
 <table>
   <tr><th>담당자명 칸</th><th>의미</th><th>담당자가 할 일</th></tr>
-  <tr><td><span class="ai">AI 분류</span></td><td>규칙상 명확해 자동 확정된 건(1단). 학습과 무관한 질의, 의도 판단 불가, 답변·서비스 범위 벗어남, 자료 부재가 명확한 데이터 없음. 유관 부서 없음</td><td>없음</td></tr>
+  <tr><td><span class="ai">AI 분류</span></td><td>규칙상 명확해 자동 확정된 건(1단). 서비스 제공 범위 외, 판단 불가(의도 불명확·넓은 질의), 자료 부재가 명확한 데이터 없음. 유관 부서 없음</td><td>없음</td></tr>
   <tr><td><span class="ai">AI 분류</span> <span class="badge review">확인 필요</span></td><td>애매한 건(2단). 원인 분류·부서·상태·피드백 내용 초안이 채워져 있고 담당자 확인 전. 모달 상단에 확인 포인트 표시</td><td>초안 확인·수정 후 저장</td></tr>
   <tr><td>담당자명</td><td>사람이 직접 작성했거나, 확인 필요 건을 확인·저장한 건</td><td>없음</td></tr>
 </table>
@@ -101,7 +101,7 @@
 <h2>6. 기준 수정이 필요할 때</h2>
 <table>
   <tr><th>바꿀 내용</th><th>파일 (레포 기준)</th></tr>
-  <tr><td>원인 분류 정의, 1단·2단 규칙, 피드백 문장 작성 방식</td><td><code>tools/judge/prompts/불만족_피드백_판정_프롬프트_v1.2.md</code></td></tr>
+  <tr><td>원인 분류 정의, 1단·2단 규칙, 피드백 문장 작성 방식</td><td><code>tools/judge/prompts/불만족_피드백_판정_프롬프트_v1.3.md</code></td></tr>
   <tr><td>AI 검색이 참조하는 데이터 범위 (신규 기능 반영 등)</td><td><code>tools/judge/docs/참조데이터범위_v1.0_261109.md</code></td></tr>
   <tr><td>유관 부서 추가·변경</td><td><code>tools/judge/docs/유관부서_배정기준_v1.0_261109.md</code> (<code>lib/departments.ts</code> 목록과 일치 유지)</td></tr>
 </table>

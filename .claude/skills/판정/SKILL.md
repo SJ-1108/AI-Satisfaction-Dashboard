@@ -27,7 +27,7 @@ description: 대시보드에 올릴 업로드 원본(Metabase 내보내기 CSV/X
    - 건당 출력 스키마(JSON 객체, 배열로 모음):
      ```
      { "no": <입력 JSON의 no 그대로>, "q": "<질의어>", "intent": "<의도 해석 1문장>",
-       "cause_category": "<10개 원인 분류 중 하나>", "related_departments": ["<배정기준 문서의 부서명>", ...],
+       "cause_category": "<11개 원인 분류 중 하나>", "related_departments": ["<배정기준 문서의 부서명>", ...],
        "status": "<처리 불가|검토중|보류|처리완료|미확인>", "action": "<피드백 내용, ~함/~됨/~임 종결, 1~3문장>",
        "tier": "<1단|2단>", "tier_reason": "<단계 근거 또는 담당자 확인 포인트>",
        "confidence": <0~1>, "alternatives": ["<대안 원인 분류>", ...] }
